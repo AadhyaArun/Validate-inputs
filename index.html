@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p> Enter Age and name and click ok button.</p>
+    Name:
+    <input id="text">
+    Age:
+    <input id="id1" type="number" max="18" min="1" required>
+    <button onclick="myFunction()"> OK </button>
+    <p> If age is less than 18, or moree than 1, an error messag will be display. </p>
+    <p id="result"></p>
+    <script>
+        function myFunction() {
+            var inpObj = document.getElementById("id1")
+            if (!inpObj.checkValidity()) {
+                document.getElementById("result").innerHTML = inpObj.validationMessage;
+            } else {
+                document.getElementById("result").innerHTML = "Input OK";
+            }
+        }
+    </script>
+</body>
+
+</html>
